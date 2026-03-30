@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm Saka Johnson.<br>Level 400 CS @UG<br>I'm a frontend developer , but I'm currently learning data engineering.<br>Why ? because everyone works with data , so get's the data for you to use<br><br>Sit back and enjoy the show!
+I'm Saka Johnson.<br>Level 400 CS @UG<br>I'm a frontend developer <br>Currently improving my react and typescript knowledge<br><br>Sit back and enjoy the show!
 
 
 ## 🌐 Socials:
